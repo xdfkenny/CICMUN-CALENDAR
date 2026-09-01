@@ -1,16 +1,16 @@
 {
   "metadata": {
     "title": "mymun Conference Date Extract (Cleaned)",
-    "sourceFile": "/Users/xdfke/Documents/CICMUN-CALENDAR/output/mymun_calendar_eu_as_dates.md",
+    "sourceFile": "/Users/xdfke/Documents/CICMUN-CALENDAR/output/mymun_calendar_world.md",
     "generatedFiles": [
-      "/Users/xdfke/Documents/CICMUN-CALENDAR/output/mymun_calendar_eu_as_dates_cleaned.md",
-      "/Users/xdfke/Documents/CICMUN-CALENDAR/output/mymun_calendar_eu_as_dates_cleaned.json",
+      "/Users/xdfke/Documents/CICMUN-CALENDAR/output/mymun_calendar_world_cleaned.md",
+      "/Users/xdfke/Documents/CICMUN-CALENDAR/output/mymun_calendar_world_cleaned.json",
       "/Users/xdfke/Documents/CICMUN-CALENDAR/app/assets/data/international-events.json"
     ],
-    "sourcePage": "https://mymun.com/conferences/calendar?a=eu,as&s=fe&r=desc",
+    "sourcePage": "https://mymun.com/conferences/calendar?a=eu,as,sa,na,af,oc&s=fe&r=desc",
     "extractionDate": "2026-09-01",
-    "effectiveFilters": "Europe + Asia (`a=eu,as`), in-person only, future conferences, sort by price descending (`s=fe&r=desc`).",
-    "exportMethod": "full filtered conference list API pull for review (9 pages at up to 50 rows per page, deduplicated by slug): `https://mymun.com/api/conferences?filter_time=future&sb=fe&order=desc&filter_cont=eu&filter_cont=as&online_conf=false&page={page}&per_page={perPage}`",
+    "effectiveFilters": "All continents (`a=eu,as,sa,na,af,oc`), in-person only, future conferences, sort by price descending (`s=fe&r=desc`).",
+    "exportMethod": "full filtered conference list API pull for review (11 pages at up to 50 rows per page, deduplicated by slug): `https://mymun.com/api/conferences?filter_time=future&sb=fe&order=desc&filter_cont=eu&filter_cont=as&filter_cont=sa&filter_cont=na&filter_cont=af&filter_cont=oc&online_conf=false&page={page}&per_page={perPage}`",
     "note": "The calendar view loads month-by-month and its calendar data request drops the sort params. This export pages through the full filtered conference list endpoint (the API caps each response at 50 rows, so multiple pages are fetched and deduplicated by conference slug) so all filtered conference date ranges are captured in one file. A source-side MUN relevance filter then keeps only entries whose slug, title, or name indicates a MUN or United Nations simulation.",
     "reviewOrdering": "chronological by start date",
     "passportOrigin": "Venezuela",
@@ -20,33 +20,38 @@
       "Removed malformed records whose end date is earlier than the start date."
     ],
     "counts": {
-      "original": 354,
-      "cleaned": 353,
+      "original": 462,
+      "cleaned": 461,
       "removed": 1,
-      "destinations": 61
+      "destinations": 83
     },
     "removalSummary": {
       "cancelled": 0,
       "invalidDateRanges": 1
     },
     "monthBreakdown": {
-      "2026-09": 56,
-      "2026-10": 78,
-      "2026-11": 72,
-      "2026-12": 25,
-      "2027-01": 26,
-      "2027-02": 29,
-      "2027-03": 25,
-      "2027-04": 18,
-      "2027-05": 7,
-      "2027-06": 7,
-      "2027-07": 3,
-      "2027-08": 1,
+      "2026-09": 74,
+      "2026-10": 97,
+      "2026-11": 91,
+      "2026-12": 31,
+      "2027-01": 33,
+      "2027-02": 39,
+      "2027-03": 35,
+      "2027-04": 24,
+      "2027-05": 8,
+      "2027-06": 8,
+      "2027-07": 4,
+      "2027-08": 3,
       "2027-09": 1,
       "2027-10": 1,
-      "2027-11": 1,
+      "2027-11": 2,
+      "2028-04": 2,
+      "2028-11": 1,
       "2029-02": 1,
-      "2029-06": 2
+      "2029-06": 3,
+      "2029-11": 1,
+      "2030-11": 1,
+      "2031-10": 1
     }
   },
   "destinations": [
@@ -144,6 +149,134 @@
       ]
     },
     {
+      "key": "argentina",
+      "label": "Argentina",
+      "flag": "🇦🇷",
+      "visaPolicy": {
+        "category": "visa-free",
+        "label": "Visa-free",
+        "stayLimit": "90 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 3,
+      "nextEventDate": "2026-09-03",
+      "lastEventDate": "2026-11-01",
+      "cities": [
+        "Córdoba",
+        "La Lucila",
+        "Puerto Madryn"
+      ],
+      "events": [
+        {
+          "id": "monul-2026-2026-09-03",
+          "title": "MONUL 2026",
+          "startDate": "2026-09-03",
+          "endDate": "2026-09-04",
+          "startMonth": "2026-09",
+          "location": "Puerto Madryn, Argentina",
+          "price": "n/a",
+          "verified": true,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/monul-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Puerto Madryn",
+          "destinationKey": "argentina",
+          "destinationLabel": "Argentina",
+          "destinationFlag": "🇦🇷",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "lincolnmun-2026-2026-10-02",
+          "title": "LINCOLNMUN 2026",
+          "startDate": "2026-10-02",
+          "endDate": "2026-10-04",
+          "startMonth": "2026-10",
+          "location": "La Lucila, Argentina",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/lincolnmun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "La Lucila",
+          "destinationKey": "argentina",
+          "destinationLabel": "Argentina",
+          "destinationFlag": "🇦🇷",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mnurr-2026-2026-10-29",
+          "title": "MNURR 2026",
+          "startDate": "2026-10-29",
+          "endDate": "2026-11-01",
+          "startMonth": "2026-10",
+          "location": "Córdoba, Argentina",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/mnurr-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Córdoba",
+          "destinationKey": "argentina",
+          "destinationLabel": "Argentina",
+          "destinationFlag": "🇦🇷",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "key": "armenia",
       "label": "Armenia",
       "flag": "🇦🇲",
@@ -197,6 +330,66 @@
               {
                 "label": "Armenia MFA: visa and e-visa guidance",
                 "url": "https://www.mfa.am/en/visa/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "australia",
+      "label": "Australia",
+      "flag": "🇦🇺",
+      "visaPolicy": {
+        "category": "eVisa",
+        "label": "eVisa",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 1,
+      "nextEventDate": "2026-09-12",
+      "lastEventDate": "2026-09-14",
+      "cities": [
+        "Canberra"
+      ],
+      "events": [
+        {
+          "id": "anmun-au-2026-2026-09-12",
+          "title": "ANMUN AU 2026",
+          "startDate": "2026-09-12",
+          "endDate": "2026-09-14",
+          "startMonth": "2026-09",
+          "location": "Canberra, Australia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/anmun-au-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Canberra",
+          "destinationKey": "australia",
+          "destinationLabel": "Australia",
+          "destinationFlag": "🇦🇺",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
               }
             ]
           }
@@ -799,6 +992,262 @@
       ]
     },
     {
+      "key": "bolivia",
+      "label": "Bolivia",
+      "flag": "🇧🇴",
+      "visaPolicy": {
+        "category": "visa-free",
+        "label": "Visa-free",
+        "stayLimit": "90 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 1,
+      "nextEventDate": "2026-10-29",
+      "lastEventDate": "2026-10-31",
+      "cities": [
+        "Sucre"
+      ],
+      "events": [
+        {
+          "id": "charcas-2026-2026-10-29",
+          "title": "CHARCAS 2026",
+          "startDate": "2026-10-29",
+          "endDate": "2026-10-31",
+          "startMonth": "2026-10",
+          "location": "Sucre, Bolivia (Plurinational State of)",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/charcas-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Sucre",
+          "destinationKey": "bolivia",
+          "destinationLabel": "Bolivia",
+          "destinationFlag": "🇧🇴",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "brazil",
+      "label": "Brazil",
+      "flag": "🇧🇷",
+      "visaPolicy": {
+        "category": "visa-free",
+        "label": "Visa-free",
+        "stayLimit": "60 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 5,
+      "nextEventDate": "2026-09-03",
+      "lastEventDate": "2026-10-10",
+      "cities": [
+        "Aracaju",
+        "Campinas",
+        "Rio de Janeiro",
+        "Salvador",
+        "São Paulo"
+      ],
+      "events": [
+        {
+          "id": "famun-facamp-2026-2026-09-03",
+          "title": "FAMUN FACAMP 2026",
+          "startDate": "2026-09-03",
+          "endDate": "2026-09-06",
+          "startMonth": "2026-09",
+          "location": "Campinas, Brazil",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/famun-facamp-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Campinas",
+          "destinationKey": "brazil",
+          "destinationLabel": "Brazil",
+          "destinationFlag": "🇧🇷",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "60 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "senamun-2026-2026-09-11",
+          "title": "Senamun 2026",
+          "startDate": "2026-09-11",
+          "endDate": "2026-09-12",
+          "startMonth": "2026-09",
+          "location": "São Paulo, Brazil",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/senamun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "São Paulo",
+          "destinationKey": "brazil",
+          "destinationLabel": "Brazil",
+          "destinationFlag": "🇧🇷",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "60 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tbsrjmun-2027-2026-09-11",
+          "title": "TBSRJMUN 2026",
+          "startDate": "2026-09-11",
+          "endDate": "2026-09-13",
+          "startMonth": "2026-09",
+          "location": "Rio de Janeiro, Brazil",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/tbsrjmun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Rio de Janeiro",
+          "destinationKey": "brazil",
+          "destinationLabel": "Brazil",
+          "destinationFlag": "🇧🇷",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "60 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "amado-mun-2026-2026-09-17",
+          "title": "Amado MUN 2026",
+          "startDate": "2026-09-17",
+          "endDate": "2026-09-19",
+          "startMonth": "2026-09",
+          "location": "Salvador, Brazil",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/amado-mun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Salvador",
+          "destinationKey": "brazil",
+          "destinationLabel": "Brazil",
+          "destinationFlag": "🇧🇷",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "60 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "navismun-2026-2026-10-10",
+          "title": "NAVISMUN 2026",
+          "startDate": "2026-10-10",
+          "endDate": "2026-10-10",
+          "startMonth": "2026-10",
+          "location": "Aracaju, Brazil",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/navismun-2026",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Aracaju",
+          "destinationKey": "brazil",
+          "destinationLabel": "Brazil",
+          "destinationFlag": "🇧🇷",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "60 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "key": "bulgaria",
       "label": "Bulgaria",
       "flag": "🇧🇬",
@@ -972,6 +1421,269 @@
       ]
     },
     {
+      "key": "canada",
+      "label": "Canada",
+      "flag": "🇨🇦",
+      "visaPolicy": {
+        "category": "visa-required",
+        "label": "Visa required",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 7,
+      "nextEventDate": "2026-10-27",
+      "lastEventDate": "2027-03-21",
+      "cities": [
+        "Calgary",
+        "Markham",
+        "Montreal",
+        "rothesay",
+        "Toronto",
+        "Victoria"
+      ],
+      "events": [
+        {
+          "id": "gfmun-x-2026-2026-10-27",
+          "title": "GFMUN X 2026",
+          "startDate": "2026-10-27",
+          "endDate": "2026-10-28",
+          "startMonth": "2026-10",
+          "location": "rothesay, Canada",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/gfmun-x-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "rothesay",
+          "destinationKey": "canada",
+          "destinationLabel": "Canada",
+          "destinationFlag": "🇨🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "southmun-2026-2026-11-20",
+          "title": "Southmun 2026",
+          "startDate": "2026-11-20",
+          "endDate": "2026-11-21",
+          "startMonth": "2026-11",
+          "location": "Calgary, Canada",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/southmun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Calgary",
+          "destinationKey": "canada",
+          "destinationLabel": "Canada",
+          "destinationFlag": "🇨🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "markmun-2026-2026-11-28",
+          "title": "MarkMUN 2026",
+          "startDate": "2026-11-28",
+          "endDate": "2026-11-29",
+          "startMonth": "2026-11",
+          "location": "Markham, Canada",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/markmun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Markham",
+          "destinationKey": "canada",
+          "destinationLabel": "Canada",
+          "destinationFlag": "🇨🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "vihsmun-2027-2027-01-08",
+          "title": "VIHSMUN 2027",
+          "startDate": "2027-01-08",
+          "endDate": "2027-01-08",
+          "startMonth": "2027-01",
+          "location": "Victoria, Canada",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/vihsmun-2027",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Victoria",
+          "destinationKey": "canada",
+          "destinationLabel": "Canada",
+          "destinationFlag": "🇨🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "namun-2027-2027-02-18",
+          "title": "NAMUN 2027",
+          "startDate": "2027-02-18",
+          "endDate": "2027-02-20",
+          "startMonth": "2027-02",
+          "location": "Toronto, Canada",
+          "price": "$129.03",
+          "verified": true,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/namun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Toronto",
+          "destinationKey": "canada",
+          "destinationLabel": "Canada",
+          "destinationFlag": "🇨🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tmun-v-2027-2027-03-12",
+          "title": "TMUN V 2027",
+          "startDate": "2027-03-12",
+          "endDate": "2027-03-14",
+          "startMonth": "2027-03",
+          "location": "Toronto, Canada",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/tmun-v-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Toronto",
+          "destinationKey": "canada",
+          "destinationLabel": "Canada",
+          "destinationFlag": "🇨🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "conmun-2027-2027-03-18",
+          "title": "ConMUN 2027",
+          "startDate": "2027-03-18",
+          "endDate": "2027-03-21",
+          "startMonth": "2027-03",
+          "location": "Montreal, Canada",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/conmun-2027",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Montreal",
+          "destinationKey": "canada",
+          "destinationLabel": "Canada",
+          "destinationFlag": "🇨🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "key": "china",
       "label": "China",
       "flag": "🇨🇳",
@@ -1014,6 +1726,296 @@
           "destinationKey": "china",
           "destinationLabel": "China",
           "destinationFlag": "🇨🇳",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "colombia",
+      "label": "Colombia",
+      "flag": "🇨🇴",
+      "visaPolicy": {
+        "category": "visa-free",
+        "label": "Visa-free",
+        "stayLimit": "90 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 6,
+      "nextEventDate": "2026-09-02",
+      "lastEventDate": "2026-12-11",
+      "cities": [
+        "Bogotá",
+        "Bogotá D.C.",
+        "Cali",
+        "Cartagena de Indias",
+        "Medellin",
+        "Medellín"
+      ],
+      "events": [
+        {
+          "id": "gjjcmun-2026-2026-09-02",
+          "title": "GJJCMUN 2026",
+          "startDate": "2026-09-02",
+          "endDate": "2026-09-03",
+          "startMonth": "2026-09",
+          "location": "Bogotá, Colombia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/gjjcmun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Bogotá",
+          "destinationKey": "colombia",
+          "destinationLabel": "Colombia",
+          "destinationFlag": "🇨🇴",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cmcmunx-2026-2026-09-14",
+          "title": "CMCMUNX 2026",
+          "startDate": "2026-09-14",
+          "endDate": "2026-09-16",
+          "startMonth": "2026-09",
+          "location": "Cartagena de Indias, Colombia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/cmcmunx-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Cartagena de Indias",
+          "destinationKey": "colombia",
+          "destinationLabel": "Colombia",
+          "destinationFlag": "🇨🇴",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ccmmun-2026-2026-09-16",
+          "title": "CCMMUN 2026",
+          "startDate": "2026-09-16",
+          "endDate": "2026-09-18",
+          "startMonth": "2026-09",
+          "location": "Medellin, Colombia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/ccmmun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Medellin",
+          "destinationKey": "colombia",
+          "destinationLabel": "Colombia",
+          "destinationFlag": "🇨🇴",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "munur-2026-2026-10-30",
+          "title": "MUNUR 2026",
+          "startDate": "2026-10-30",
+          "endDate": "2026-11-02",
+          "startMonth": "2026-10",
+          "location": "Bogotá D.C., Colombia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/munur-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Bogotá D.C.",
+          "destinationKey": "colombia",
+          "destinationLabel": "Colombia",
+          "destinationFlag": "🇨🇴",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "iecmmun-2026-2026-11-11",
+          "title": "IECMMUN 2026",
+          "startDate": "2026-11-11",
+          "endDate": "2026-11-13",
+          "startMonth": "2026-11",
+          "location": "Medellín, Colombia",
+          "price": "Col$150000.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/iecmmun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Medellín",
+          "destinationKey": "colombia",
+          "destinationLabel": "Colombia",
+          "destinationFlag": "🇨🇴",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "caamun-2026-2026-12-09",
+          "title": "CAAMUN 2026",
+          "startDate": "2026-12-09",
+          "endDate": "2026-12-11",
+          "startMonth": "2026-12",
+          "location": "Cali, Colombia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/caamun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Cali",
+          "destinationKey": "colombia",
+          "destinationLabel": "Colombia",
+          "destinationFlag": "🇨🇴",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "costa-rica",
+      "label": "Costa Rica",
+      "flag": "🇨🇷",
+      "visaPolicy": {
+        "category": "visa-required",
+        "label": "Visa required",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 1,
+      "nextEventDate": "2026-09-25",
+      "lastEventDate": "2026-09-27",
+      "cities": [
+        "San Jose"
+      ],
+      "events": [
+        {
+          "id": "crimun-2026-2026-09-25",
+          "title": "CRIMUN 2026",
+          "startDate": "2026-09-25",
+          "endDate": "2026-09-27",
+          "startMonth": "2026-09",
+          "location": "San Jose, Costa Rica",
+          "price": "$165.00",
+          "verified": true,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/crimun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "San Jose",
+          "destinationKey": "costa-rica",
+          "destinationLabel": "Costa Rica",
+          "destinationFlag": "🇨🇷",
           "visaPolicy": {
             "category": "visa-required",
             "label": "Visa required",
@@ -1954,6 +2956,330 @@
               {
                 "label": "European Commission: EU visa policy",
                 "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "ecuador",
+      "label": "Ecuador",
+      "flag": "🇪🇨",
+      "visaPolicy": {
+        "category": "eVisa",
+        "label": "eVisa",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 4,
+      "nextEventDate": "2026-10-15",
+      "lastEventDate": "2027-08-07",
+      "cities": [
+        "Guayaquil",
+        "Machala",
+        "Portoviejo",
+        "Quito"
+      ],
+      "events": [
+        {
+          "id": "imune-2026-2026-10-15",
+          "title": "IMUNE 2026",
+          "startDate": "2026-10-15",
+          "endDate": "2026-10-17",
+          "startMonth": "2026-10",
+          "location": "Quito, Ecuador",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/imune-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Quito",
+          "destinationKey": "ecuador",
+          "destinationLabel": "Ecuador",
+          "destinationFlag": "🇪🇨",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mun-cdn-2026-2026-11-26",
+          "title": "MUN-CDN 2026",
+          "startDate": "2026-11-26",
+          "endDate": "2026-11-28",
+          "startMonth": "2026-11",
+          "location": "Portoviejo, Ecuador",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/mun-cdn-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Portoviejo",
+          "destinationKey": "ecuador",
+          "destinationLabel": "Ecuador",
+          "destinationFlag": "🇪🇨",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "el-oro-mun-2026-2026-12-16",
+          "title": "El Oro MUN 2026",
+          "startDate": "2026-12-16",
+          "endDate": "2026-12-19",
+          "startMonth": "2026-12",
+          "location": "Machala, Ecuador",
+          "price": "$30.00",
+          "verified": true,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/el-oro-mun-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Machala",
+          "destinationKey": "ecuador",
+          "destinationLabel": "Ecuador",
+          "destinationFlag": "🇪🇨",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ecomun-v-2027-2027-08-07",
+          "title": "ECOMUN V 2027",
+          "startDate": "2027-08-07",
+          "endDate": "2027-08-07",
+          "startMonth": "2027-08",
+          "location": "Guayaquil, Ecuador",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/ecomun-v-2027",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Guayaquil",
+          "destinationKey": "ecuador",
+          "destinationLabel": "Ecuador",
+          "destinationFlag": "🇪🇨",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "egypt",
+      "label": "Egypt",
+      "flag": "🇪🇬",
+      "visaPolicy": {
+        "category": "eVisa or visa on arrival",
+        "label": "eVisa or visa on arrival",
+        "stayLimit": "30 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 4,
+      "nextEventDate": "2026-09-05",
+      "lastEventDate": "2027-01-23",
+      "cities": [
+        "Alexandria",
+        "Cairo",
+        "El Gouna",
+        "Kairo"
+      ],
+      "events": [
+        {
+          "id": "dsbkmun-2026-2026-09-05",
+          "title": "DSBKMUN 2026",
+          "startDate": "2026-09-05",
+          "endDate": "2026-09-12",
+          "startMonth": "2026-09",
+          "location": "Kairo, Egypt",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/dsbkmun-2026",
+          "durationDays": 8,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Kairo",
+          "destinationKey": "egypt",
+          "destinationLabel": "Egypt",
+          "destinationFlag": "🇪🇬",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "30 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sasmun-xiiii-2026-2026-11-19",
+          "title": "SASMUN XIIII 2026",
+          "startDate": "2026-11-19",
+          "endDate": "2026-11-21",
+          "startMonth": "2026-11",
+          "location": "Alexandria, Egypt",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/sasmun-xiiii-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Alexandria",
+          "destinationKey": "egypt",
+          "destinationLabel": "Egypt",
+          "destinationFlag": "🇪🇬",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "30 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mmun-i-2026-2026-11-25",
+          "title": "MMUN I 2026",
+          "startDate": "2026-11-25",
+          "endDate": "2026-11-28",
+          "startMonth": "2026-11",
+          "location": "El Gouna, Egypt",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/mmun-i-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "El Gouna",
+          "destinationKey": "egypt",
+          "destinationLabel": "Egypt",
+          "destinationFlag": "🇪🇬",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "30 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cwmun-cairo-2027-2027-01-21",
+          "title": "CWMUN Cairo 2027",
+          "startDate": "2027-01-21",
+          "endDate": "2027-01-23",
+          "startMonth": "2027-01",
+          "location": "Cairo, Egypt",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/cwmun-cairo-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Cairo",
+          "destinationKey": "egypt",
+          "destinationLabel": "Egypt",
+          "destinationFlag": "🇪🇬",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "30 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
               }
             ]
           }
@@ -6412,6 +7738,66 @@
       ]
     },
     {
+      "key": "kenya",
+      "label": "Kenya",
+      "flag": "🇰🇪",
+      "visaPolicy": {
+        "category": "eTA",
+        "label": "eTA",
+        "stayLimit": "90 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 1,
+      "nextEventDate": "2027-08-16",
+      "lastEventDate": "2027-08-20",
+      "cities": [
+        "Nairobi"
+      ],
+      "events": [
+        {
+          "id": "ubuntumun-2027-2027-08-16",
+          "title": "UbuntuMUN 2027",
+          "startDate": "2027-08-16",
+          "endDate": "2027-08-20",
+          "startMonth": "2027-08",
+          "location": "Nairobi, Kenya",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/ubuntumun-2027",
+          "durationDays": 5,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Nairobi",
+          "destinationKey": "kenya",
+          "destinationLabel": "Kenya",
+          "destinationFlag": "🇰🇪",
+          "visaPolicy": {
+            "category": "eTA",
+            "label": "eTA",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "key": "kosovo",
       "label": "Kosovo",
       "flag": "🇽🇰",
@@ -6517,6 +7903,99 @@
           "visaPolicy": {
             "category": "visa-required",
             "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "libya",
+      "label": "Libya",
+      "flag": "🇱🇾",
+      "visaPolicy": {
+        "category": "eVisa",
+        "label": "eVisa",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 2,
+      "nextEventDate": "2026-09-17",
+      "lastEventDate": "2026-12-08",
+      "cities": [
+        "tripoli"
+      ],
+      "events": [
+        {
+          "id": "iksmun-2026-2026-09-17",
+          "title": "IKSMUN 2026",
+          "startDate": "2026-09-17",
+          "endDate": "2026-09-19",
+          "startMonth": "2026-09",
+          "location": "tripoli, Libya",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/iksmun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "tripoli",
+          "destinationKey": "libya",
+          "destinationLabel": "Libya",
+          "destinationFlag": "🇱🇾",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "uotmun-2026-2026-12-05",
+          "title": "UOTMUN 2026",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-08",
+          "startMonth": "2026-12",
+          "location": "tripoli, Libya",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/uotmun-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "tripoli",
+          "destinationKey": "libya",
+          "destinationLabel": "Libya",
+          "destinationFlag": "🇱🇾",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
             "stayLimit": null,
             "verifiedAt": "2026-09-01",
             "passportOrigin": "Venezuela",
@@ -6872,6 +8351,371 @@
       ]
     },
     {
+      "key": "mexico",
+      "label": "Mexico",
+      "flag": "🇲🇽",
+      "visaPolicy": {
+        "category": "visa-required",
+        "label": "Visa required",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 10,
+      "nextEventDate": "2026-09-24",
+      "lastEventDate": "2027-06-25",
+      "cities": [
+        "Guadalajara",
+        "Merida",
+        "Mexico City",
+        "Monterrey",
+        "Naucalpan, Estado de México",
+        "PUEBLA",
+        "San Luis Potosí",
+        "San Luis Potosí, San Luis Potosí",
+        "TBA/Por Confirmar"
+      ],
+      "events": [
+        {
+          "id": "fesamun-xvii-2026-2026-09-24",
+          "title": "FESAMUN XVII 2026",
+          "startDate": "2026-09-24",
+          "endDate": "2026-09-25",
+          "startMonth": "2026-09",
+          "location": "Naucalpan, Estado de México, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/fesamun-xvii-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Naucalpan, Estado de México",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "uadymun-2026-2026-10-14",
+          "title": "UADYMUN 2026",
+          "startDate": "2026-10-14",
+          "endDate": "2026-10-17",
+          "startMonth": "2026-10",
+          "location": "Merida, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/uadymun-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Merida",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mexmun-2026-2026-10-15",
+          "title": "MEXMUN 2026",
+          "startDate": "2026-10-15",
+          "endDate": "2026-10-17",
+          "startMonth": "2026-10",
+          "location": "Mexico City, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/mexmun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Mexico City",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tecmun-slp-2026-2026-11-12",
+          "title": "TECMUN SLP 2026",
+          "startDate": "2026-11-12",
+          "endDate": "2026-11-13",
+          "startMonth": "2026-11",
+          "location": "San Luis Potosí, San Luis Potosí, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/tecmun-slp-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "San Luis Potosí, San Luis Potosí",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cidebmun-2026-2026-11-14",
+          "title": "CIDEBMUN 2026",
+          "startDate": "2026-11-14",
+          "endDate": "2026-11-15",
+          "startMonth": "2026-11",
+          "location": "Monterrey, Mexico",
+          "price": "$650.00",
+          "verified": true,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/cidebmun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Monterrey",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "santa-fe-mun-2026-2026-12-09",
+          "title": "Santa Fe MUN 2026",
+          "startDate": "2026-12-09",
+          "endDate": "2026-12-12",
+          "startMonth": "2026-12",
+          "location": "Mexico City, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/santa-fe-mun-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Mexico City",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "guamun-2027-2027-02-11",
+          "title": "GUAMUN 2027",
+          "startDate": "2027-02-11",
+          "endDate": "2027-02-12",
+          "startMonth": "2027-02",
+          "location": "Guadalajara, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/guamun-2027",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Guadalajara",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "munimm-2027-2027-02-18",
+          "title": "MUNIMM 2027",
+          "startDate": "2027-02-18",
+          "endDate": "2027-02-19",
+          "startMonth": "2027-02",
+          "location": "PUEBLA, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/munimm-2027",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "PUEBLA",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "realmun-int-2027-2027-03-17",
+          "title": "RealMUN INT 2027",
+          "startDate": "2027-03-17",
+          "endDate": "2027-03-19",
+          "startMonth": "2027-03",
+          "location": "San Luis Potosí, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/realmun-int-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "San Luis Potosí",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "fepmun-2027-2027-06-21",
+          "title": "FEPMUN 2027",
+          "startDate": "2027-06-21",
+          "endDate": "2027-06-25",
+          "startMonth": "2027-06",
+          "location": "TBA/Por Confirmar, Mexico",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/fepmun-2027",
+          "durationDays": 5,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "TBA/Por Confirmar",
+          "destinationKey": "mexico",
+          "destinationLabel": "Mexico",
+          "destinationFlag": "🇲🇽",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "key": "moldova",
       "label": "Moldova",
       "flag": "🇲🇩",
@@ -6993,6 +8837,134 @@
               {
                 "label": "Mongolia e-Visa official portal",
                 "url": "https://evisa.mn/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "morocco",
+      "label": "Morocco",
+      "flag": "🇲🇦",
+      "visaPolicy": {
+        "category": "visa-required",
+        "label": "Visa required",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 3,
+      "nextEventDate": "2027-01-08",
+      "lastEventDate": "2027-03-21",
+      "cities": [
+        "casablanca",
+        "MARRAKECH",
+        "Rabat"
+      ],
+      "events": [
+        {
+          "id": "gyc-mun-2027-2027-01-08",
+          "title": "gyc mun 2027",
+          "startDate": "2027-01-08",
+          "endDate": "2027-01-10",
+          "startMonth": "2027-01",
+          "location": "casablanca, Morocco",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/gyc-mun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "casablanca",
+          "destinationKey": "morocco",
+          "destinationLabel": "Morocco",
+          "destinationFlag": "🇲🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "jcmun-2027-2027-01-12",
+          "title": "JCMUN 2027",
+          "startDate": "2027-01-12",
+          "endDate": "2027-01-14",
+          "startMonth": "2027-01",
+          "location": "Rabat, Morocco",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/jcmun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Rabat",
+          "destinationKey": "morocco",
+          "destinationLabel": "Morocco",
+          "destinationFlag": "🇲🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mismun-2027-2027-03-19",
+          "title": "MISMUN 2027",
+          "startDate": "2027-03-19",
+          "endDate": "2027-03-21",
+          "startMonth": "2027-03",
+          "location": "MARRAKECH, Morocco",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/mismun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "MARRAKECH",
+          "destinationKey": "morocco",
+          "destinationLabel": "Morocco",
+          "destinationFlag": "🇲🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
               }
             ]
           }
@@ -7801,6 +9773,159 @@
       ]
     },
     {
+      "key": "new-zealand",
+      "label": "New Zealand",
+      "flag": "🇳🇿",
+      "visaPolicy": {
+        "category": "visa-required",
+        "label": "Visa required",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 1,
+      "nextEventDate": "2027-05-21",
+      "lastEventDate": "2027-05-23",
+      "cities": [
+        "Wellington"
+      ],
+      "events": [
+        {
+          "id": "rongmun-2026-2027-05-21",
+          "title": "RongMUN 2027",
+          "startDate": "2027-05-21",
+          "endDate": "2027-05-23",
+          "startMonth": "2027-05",
+          "location": "Wellington, New Zealand",
+          "price": "NZ$75.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/rongmun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Wellington",
+          "destinationKey": "new-zealand",
+          "destinationLabel": "New Zealand",
+          "destinationFlag": "🇳🇿",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "nigeria",
+      "label": "Nigeria",
+      "flag": "🇳🇬",
+      "visaPolicy": {
+        "category": "eVisa",
+        "label": "eVisa",
+        "stayLimit": "90 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 2,
+      "nextEventDate": "2026-09-10",
+      "lastEventDate": "2026-09-20",
+      "cities": [
+        "Lagos"
+      ],
+      "events": [
+        {
+          "id": "lmun-2026-2026-09-10",
+          "title": "LMUN  2026",
+          "startDate": "2026-09-10",
+          "endDate": "2026-09-13",
+          "startMonth": "2026-09",
+          "location": "Lagos, Nigeria",
+          "price": "n/a",
+          "verified": true,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/lmun-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Lagos",
+          "destinationKey": "nigeria",
+          "destinationLabel": "Nigeria",
+          "destinationFlag": "🇳🇬",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ivymun-africa-2026-2026-09-18",
+          "title": "IvyMUN AFrica 2026",
+          "startDate": "2026-09-18",
+          "endDate": "2026-09-20",
+          "startMonth": "2026-09",
+          "location": "Lagos, Nigeria",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/ivymun-africa-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Lagos",
+          "destinationKey": "nigeria",
+          "destinationLabel": "Nigeria",
+          "destinationFlag": "🇳🇬",
+          "visaPolicy": {
+            "category": "eVisa",
+            "label": "eVisa",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "key": "norway",
       "label": "Norway",
       "flag": "🇳🇴",
@@ -8351,6 +10476,193 @@
           "visaPolicy": {
             "category": "visa-free",
             "label": "Visa-free",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "panama",
+      "label": "Panama",
+      "flag": "🇵🇦",
+      "visaPolicy": {
+        "category": "visa-required",
+        "label": "Visa required",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 1,
+      "nextEventDate": "2027-01-10",
+      "lastEventDate": "2027-01-16",
+      "cities": [
+        "Panamá"
+      ],
+      "events": [
+        {
+          "id": "hnmun-la-2027-2027-01-10",
+          "title": "HNMUN-LA 2027",
+          "startDate": "2027-01-10",
+          "endDate": "2027-01-16",
+          "startMonth": "2027-01",
+          "location": "Panamá, Panama",
+          "price": "€1500.00",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/hnmun-la-2027",
+          "durationDays": 7,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Panamá",
+          "destinationKey": "panama",
+          "destinationLabel": "Panama",
+          "destinationFlag": "🇵🇦",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "peru",
+      "label": "Peru",
+      "flag": "🇵🇪",
+      "visaPolicy": {
+        "category": "visa-required",
+        "label": "Visa required",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 3,
+      "nextEventDate": "2026-09-19",
+      "lastEventDate": "2026-11-29",
+      "cities": [
+        "Cusco",
+        "Trujillo"
+      ],
+      "events": [
+        {
+          "id": "sanvi-mun-2026-2026-09-19",
+          "title": "SanVi MUN 2026",
+          "startDate": "2026-09-19",
+          "endDate": "2026-09-20",
+          "startMonth": "2026-09",
+          "location": "Trujillo, Peru",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/sanvi-mun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Trujillo",
+          "destinationKey": "peru",
+          "destinationLabel": "Peru",
+          "destinationFlag": "🇵🇪",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sopedmun-2026-2026-11-06",
+          "title": "SOPEDMUN 2026",
+          "startDate": "2026-11-06",
+          "endDate": "2026-11-08",
+          "startMonth": "2026-11",
+          "location": "Cusco, Peru",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/sopedmun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Cusco",
+          "destinationKey": "peru",
+          "destinationLabel": "Peru",
+          "destinationFlag": "🇵🇪",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "redmun-2026-2026-11-27",
+          "title": "REDMUN 2026",
+          "startDate": "2026-11-27",
+          "endDate": "2026-11-29",
+          "startMonth": "2026-11",
+          "location": "Cusco, Peru",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/redmun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Cusco",
+          "destinationKey": "peru",
+          "destinationLabel": "Peru",
+          "destinationFlag": "🇵🇪",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
             "stayLimit": null,
             "verifiedAt": "2026-09-01",
             "passportOrigin": "Venezuela",
@@ -10658,6 +12970,66 @@
               {
                 "label": "European Commission: EU visa policy",
                 "url": "https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy_en"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "rwanda",
+      "label": "Rwanda",
+      "flag": "🇷🇼",
+      "visaPolicy": {
+        "category": "eVisa or visa on arrival",
+        "label": "eVisa or visa on arrival",
+        "stayLimit": "30 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 1,
+      "nextEventDate": "2026-10-09",
+      "lastEventDate": "2026-10-11",
+      "cities": [
+        "Kigali"
+      ],
+      "events": [
+        {
+          "id": "gha-mun-2026-2026-10-09",
+          "title": "GHA MUN 2026",
+          "startDate": "2026-10-09",
+          "endDate": "2026-10-11",
+          "startMonth": "2026-10",
+          "location": "Kigali, Rwanda",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/gha-mun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Kigali",
+          "destinationKey": "rwanda",
+          "destinationLabel": "Rwanda",
+          "destinationFlag": "🇷🇼",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "30 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
               }
             ]
           }
@@ -14530,6 +16902,1582 @@
       ]
     },
     {
+      "key": "united-states",
+      "label": "United States",
+      "flag": "🇺🇸",
+      "visaPolicy": {
+        "category": "visa-required",
+        "label": "Visa required",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 46,
+      "nextEventDate": "2026-09-26",
+      "lastEventDate": "2031-11-02",
+      "cities": [
+        "Burlingame",
+        "Champaign",
+        "Chapel Hill",
+        "Chicago",
+        "Coconut Creek",
+        "Columbus",
+        "Coral Gables",
+        "Eugene",
+        "Europe",
+        "Irvine",
+        "Irving",
+        "Lakewood",
+        "Leander",
+        "Los Angeles",
+        "Medford",
+        "Miami",
+        "Naples",
+        "New York",
+        "NEW YORK",
+        "New York City",
+        "New York, NY",
+        "Norfolk",
+        "Philadelphia",
+        "Ponte Vedra",
+        "Portland",
+        "Rockford",
+        "San Diego",
+        "San Jose",
+        "Santa Monica",
+        "Seattle",
+        "St. Louis",
+        "Washington, D.C."
+      ],
+      "events": [
+        {
+          "id": "eaglemun-2026-2026-09-26",
+          "title": "EagleMUN 2026",
+          "startDate": "2026-09-26",
+          "endDate": "2026-09-27",
+          "startMonth": "2026-09",
+          "location": "Coconut Creek, United States of America",
+          "price": "n/a",
+          "verified": true,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/eaglemun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Coconut Creek",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "the-mymun-scholarship-delegation-2026-2026-10-01",
+          "title": "The mymun scholarship delegation 2026",
+          "startDate": "2026-10-01",
+          "endDate": "2026-10-02",
+          "startMonth": "2026-10",
+          "location": "Europe, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/the-mymun-scholarship-delegation-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Europe",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "romun-2026-2026-10-08",
+          "title": "ROMUN 2026",
+          "startDate": "2026-10-08",
+          "endDate": "2026-10-09",
+          "startMonth": "2026-10",
+          "location": "Rockford, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/romun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Rockford",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "unhp-damun-2026-2026-10-14",
+          "title": "UNHP DAMUN 2026",
+          "startDate": "2026-10-14",
+          "endDate": "2026-10-14",
+          "startMonth": "2026-10",
+          "location": "Irving, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/unhp-damun-2026",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Irving",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ummun-2026-2026-10-15",
+          "title": "UMMUN 2026",
+          "startDate": "2026-10-15",
+          "endDate": "2026-10-18",
+          "startMonth": "2026-10",
+          "location": "Coral Gables, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/ummun-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Coral Gables",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wumuns-2026-2026-10-16",
+          "title": "WUMUNS 2026",
+          "startDate": "2026-10-16",
+          "endDate": "2026-10-18",
+          "startMonth": "2026-10",
+          "location": "St. Louis, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/wumuns-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "St. Louis",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "irvine-high-school-invitational-2026-2026-10-24",
+          "title": "Irvine High School Invitational 2026",
+          "startDate": "2026-10-24",
+          "endDate": "2026-10-24",
+          "startMonth": "2026-10",
+          "location": "Irvine, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/irvine-high-school-invitational-2026",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Irvine",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tritonmun-2026-2026-10-25",
+          "title": "TritonMUN 2026",
+          "startDate": "2026-10-25",
+          "endDate": "2026-10-25",
+          "startMonth": "2026-10",
+          "location": "San Diego, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/tritonmun-2026",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "San Diego",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "iyadmun-2026-2026-10-27",
+          "title": "IYADMUN 2026",
+          "startDate": "2026-10-27",
+          "endDate": "2026-10-30",
+          "startMonth": "2026-10",
+          "location": "NEW YORK, United States of America",
+          "price": "€300.00",
+          "verified": true,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/iyadmun-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "NEW YORK",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-dc-2026-2026-11-06",
+          "title": "NMUN DC 2026",
+          "startDate": "2026-11-06",
+          "endDate": "2026-11-08",
+          "startMonth": "2026-11",
+          "location": "Washington, D.C., United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-dc-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Washington, D.C.",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "st-ignatius-mun-2026-2026-11-07",
+          "title": "St Ignatius MUN 2026",
+          "startDate": "2026-11-07",
+          "endDate": "2026-11-07",
+          "startMonth": "2026-11",
+          "location": "Chicago, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/st-ignatius-mun-2026",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Chicago",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "celticmunc-2026-2026-11-14",
+          "title": "CelticMUNC 2026",
+          "startDate": "2026-11-14",
+          "endDate": "2026-11-14",
+          "startMonth": "2026-11",
+          "location": "Naples, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/celticmunc-2026",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Naples",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "acadamun-2026-2026-11-14",
+          "title": "ACADAMUN 2026",
+          "startDate": "2026-11-14",
+          "endDate": "2026-11-15",
+          "startMonth": "2026-11",
+          "location": "Miami, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/acadamun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Miami",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "uncmunc-2026-2026-11-19",
+          "title": "UNCMUNC 2026",
+          "startDate": "2026-11-19",
+          "endDate": "2026-11-22",
+          "startMonth": "2026-11",
+          "location": "Chapel Hill, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/uncmunc-2026",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Chapel Hill",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nwmun-seattle-2026-2026-11-20",
+          "title": "NWMUN Seattle 2026",
+          "startDate": "2026-11-20",
+          "endDate": "2026-11-22",
+          "startMonth": "2026-11",
+          "location": "Seattle, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nwmun-seattle-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Seattle",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pmun-iii-2026-2026-12-05",
+          "title": "PMUN III 2026",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-05",
+          "startMonth": "2026-12",
+          "location": "Burlingame, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/pmun-iii-2026",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Burlingame",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sharkmun-2026-2026-12-05",
+          "title": "SharkMUN 2026",
+          "startDate": "2026-12-05",
+          "endDate": "2026-12-05",
+          "startMonth": "2026-12",
+          "location": "Ponte Vedra, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/sharkmun-2026",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Ponte Vedra",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ilmunc-2027-2027-01-21",
+          "title": "ILMUNC 2027",
+          "startDate": "2027-01-21",
+          "endDate": "2027-01-24",
+          "startMonth": "2027-01",
+          "location": "Philadelphia, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/ilmunc-2027",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Philadelphia",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "scvmun-2027-2027-01-29",
+          "title": "SCVMUN 2027",
+          "startDate": "2027-01-29",
+          "endDate": "2027-01-30",
+          "startMonth": "2027-01",
+          "location": "San Jose, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/scvmun-2027",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "San Jose",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "wemun-new-york-2027-2027-02-08",
+          "title": "WEMUN NEW YORK 2027",
+          "startDate": "2027-02-08",
+          "endDate": "2027-02-11",
+          "startMonth": "2027-02",
+          "location": "NEW YORK, United States of America",
+          "price": "$53.76",
+          "verified": true,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/wemun-new-york-2027",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "NEW YORK",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cleimun-2027-2027-02-10",
+          "title": "CLEIMUN 2027",
+          "startDate": "2027-02-10",
+          "endDate": "2027-02-12",
+          "startMonth": "2027-02",
+          "location": "Lakewood, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/cleimun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Lakewood",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "odumunc-2027-2027-02-11",
+          "title": "ODUMUNC 2027",
+          "startDate": "2027-02-11",
+          "endDate": "2027-02-14",
+          "startMonth": "2027-02",
+          "location": "Norfolk, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/odumunc-2027",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Norfolk",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nwmun-portland-2027-2027-02-12",
+          "title": "NWMUN Portland 2027",
+          "startDate": "2027-02-12",
+          "endDate": "2027-02-14",
+          "startMonth": "2027-02",
+          "location": "Portland, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nwmun-portland-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Portland",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gcmun-2027-2027-02-17",
+          "title": "GCMUN 2027",
+          "startDate": "2027-02-17",
+          "endDate": "2027-02-19",
+          "startMonth": "2027-02",
+          "location": "New York, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/gcmun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "New York",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "tumun-2027-2027-02-26",
+          "title": "TUMUN 2027",
+          "startDate": "2027-02-26",
+          "endDate": "2027-02-28",
+          "startMonth": "2027-02",
+          "location": "Medford, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/tumun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Medford",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "samo-mun-2027-2027-02-27",
+          "title": "SAMO-MUN 2027",
+          "startDate": "2027-02-27",
+          "endDate": "2027-02-27",
+          "startMonth": "2027-02",
+          "location": "Santa Monica, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/samo-mun-2027",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Santa Monica",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ekin-sny-mun-2027-2027-03-11",
+          "title": "Ekin SNY MUN 2027",
+          "startDate": "2027-03-11",
+          "endDate": "2027-03-13",
+          "startMonth": "2027-03",
+          "location": "New York, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/ekin-sny-mun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "New York",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "gcmun-ii-2027-2027-03-11",
+          "title": "GCMUN II 2027",
+          "startDate": "2027-03-11",
+          "endDate": "2027-03-13",
+          "startMonth": "2027-03",
+          "location": "New York, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/gcmun-ii-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "New York",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-ny-a-2027-2027-03-21",
+          "title": "NMUN NY A 2027",
+          "startDate": "2027-03-21",
+          "endDate": "2027-03-25",
+          "startMonth": "2027-03",
+          "location": "New York, NY, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-ny-a-2027",
+          "durationDays": 5,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "New York, NY",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "chomun-2027-2027-03-25",
+          "title": "ChoMUN 2027",
+          "startDate": "2027-03-25",
+          "endDate": "2027-03-28",
+          "startMonth": "2027-03",
+          "location": "Chicago, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/chomun-2027",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Chicago",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-ny-b-2027-2027-03-29",
+          "title": "NMUN NY B 2027",
+          "startDate": "2027-03-29",
+          "endDate": "2027-04-02",
+          "startMonth": "2027-03",
+          "location": "New York, NY, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-ny-b-2027",
+          "durationDays": 5,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "New York, NY",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cwmun-2027-2027-04-01",
+          "title": "CWMUN 2027",
+          "startDate": "2027-04-01",
+          "endDate": "2027-04-04",
+          "startMonth": "2027-04",
+          "location": "New York, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/cwmun-2027",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "New York",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "muni-2027-2027-04-02",
+          "title": "MUNI 2027",
+          "startDate": "2027-04-02",
+          "endDate": "2027-04-04",
+          "startMonth": "2027-04",
+          "location": "Champaign, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/muni-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Champaign",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "oregon-model-un-2027-2027-04-04",
+          "title": "Oregon Model UN 2027",
+          "startDate": "2027-04-04",
+          "endDate": "2027-04-04",
+          "startMonth": "2027-04",
+          "location": "Eugene, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/oregon-model-un-2027",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Eugene",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "osumun-2027-2027-04-09",
+          "title": "OSUMUN 2027",
+          "startDate": "2027-04-09",
+          "endDate": "2027-04-11",
+          "startMonth": "2027-04",
+          "location": "Columbus, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/osumun-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Columbus",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "demun-iii-2027-2027-04-17",
+          "title": "DeMUN III 2027",
+          "startDate": "2027-04-17",
+          "endDate": "2027-04-17",
+          "startMonth": "2027-04",
+          "location": "Chicago, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/demun-iii-2027",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Chicago",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "smun-i-2026-2027-04-23",
+          "title": "SMUN I 2027",
+          "startDate": "2027-04-23",
+          "endDate": "2027-04-24",
+          "startMonth": "2027-04",
+          "location": "Leander, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/smun-i-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Leander",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "mun-new-york-2027-2027-07-20",
+          "title": "MUN NEW YORK 2027",
+          "startDate": "2027-07-20",
+          "endDate": "2027-07-22",
+          "startMonth": "2027-07",
+          "location": "New York City, United States of America",
+          "price": "€399.00",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/mun-new-york-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "New York City",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-dc-2027-2027-11-04",
+          "title": "NMUN DC 2027",
+          "startDate": "2027-11-04",
+          "endDate": "2027-11-06",
+          "startMonth": "2027-11",
+          "location": "Washington, D.C., United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-dc-2027",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Washington, D.C.",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-ny-a-2028-2028-04-02",
+          "title": "NMUN NY A 2028",
+          "startDate": "2028-04-02",
+          "endDate": "2028-04-06",
+          "startMonth": "2028-04",
+          "location": "New York, NY, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-ny-a-2028",
+          "durationDays": 5,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "New York, NY",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-ny-b-2028-2028-04-09",
+          "title": "NMUN NY B 2028",
+          "startDate": "2028-04-09",
+          "endDate": "2028-04-13",
+          "startMonth": "2028-04",
+          "location": "New York, NY, United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-ny-b-2028",
+          "durationDays": 5,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "New York, NY",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-dc-2028-2028-11-03",
+          "title": "NMUN DC 2028",
+          "startDate": "2028-11-03",
+          "endDate": "2028-11-05",
+          "startMonth": "2028-11",
+          "location": "Washington, D.C., United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-dc-2028",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Washington, D.C.",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cdamun-2029-2029-06-12",
+          "title": "CDAMUN 2029",
+          "startDate": "2029-06-12",
+          "endDate": "2029-06-12",
+          "startMonth": "2029-06",
+          "location": "Los Angeles, United States of America",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/cdamun-2029",
+          "durationDays": 1,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Los Angeles",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-dc-2029-2029-11-02",
+          "title": "NMUN DC 2029",
+          "startDate": "2029-11-02",
+          "endDate": "2029-11-04",
+          "startMonth": "2029-11",
+          "location": "Washington, D.C., United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-dc-2029",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Washington, D.C.",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-dc-2030-2030-11-01",
+          "title": "NMUN DC 2030",
+          "startDate": "2030-11-01",
+          "endDate": "2030-11-03",
+          "startMonth": "2030-11",
+          "location": "Washington, D.C., United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-dc-2030",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Washington, D.C.",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "nmun-dc-2031-2031-10-31",
+          "title": "NMUN DC 2031",
+          "startDate": "2031-10-31",
+          "endDate": "2031-11-02",
+          "startMonth": "2031-10",
+          "location": "Washington, D.C., United States of America",
+          "price": "€0.00",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/nmun-dc-2031",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Washington, D.C.",
+          "destinationKey": "united-states",
+          "destinationLabel": "United States",
+          "destinationFlag": "🇺🇸",
+          "visaPolicy": {
+            "category": "visa-required",
+            "label": "Visa required",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Venezuelan ordinary passport holders require a United States visa (B-1/B-2) in advance. Arranging entry is time-sensitive; confirm current policy before planning travel.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "key": "uzbekistan",
       "label": "Uzbekistan",
       "flag": "🇺🇿",
@@ -14617,6 +18565,287 @@
               {
                 "label": "Uzbekistan MFA: visa regulations and e-visa list",
                 "url": "https://oman.mfa.uz/page/736?language=en"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "venezuela",
+      "label": "Venezuela",
+      "flag": "🇻🇪",
+      "visaPolicy": {
+        "category": "visa-free",
+        "label": "Visa-free",
+        "stayLimit": null,
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 2,
+      "nextEventDate": "2026-10-16",
+      "lastEventDate": "2026-11-02",
+      "cities": [
+        "Acarigua",
+        "Caracas"
+      ],
+      "events": [
+        {
+          "id": "camimun-2026-2026-10-16",
+          "title": "CAMIMUN 2026",
+          "startDate": "2026-10-16",
+          "endDate": "2026-10-18",
+          "startMonth": "2026-10",
+          "location": "Acarigua, Venezuela (Bolivarian Republic of)",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/camimun-2026",
+          "durationDays": 3,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Acarigua",
+          "destinationKey": "venezuela",
+          "destinationLabel": "Venezuela",
+          "destinationFlag": "🇻🇪",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "britmun-iv-2026-2026-11-01",
+          "title": "BritMUN IV 2026",
+          "startDate": "2026-11-01",
+          "endDate": "2026-11-02",
+          "startMonth": "2026-11",
+          "location": "Caracas, Venezuela (Bolivarian Republic of)",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/britmun-iv-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Caracas",
+          "destinationKey": "venezuela",
+          "destinationLabel": "Venezuela",
+          "destinationFlag": "🇻🇪",
+          "visaPolicy": {
+            "category": "visa-free",
+            "label": "Visa-free",
+            "stayLimit": null,
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "zambia",
+      "label": "Zambia",
+      "flag": "🇿🇲",
+      "visaPolicy": {
+        "category": "eVisa or visa on arrival",
+        "label": "eVisa or visa on arrival",
+        "stayLimit": "90 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 3,
+      "nextEventDate": "2026-09-25",
+      "lastEventDate": "2026-11-28",
+      "cities": [
+        "Kabwe",
+        "Lusaka"
+      ],
+      "events": [
+        {
+          "id": "emerge-mulmun-2026-2026-09-25",
+          "title": "EMERGE-MULMUN 2026",
+          "startDate": "2026-09-25",
+          "endDate": "2026-09-26",
+          "startMonth": "2026-09",
+          "location": "Kabwe, Zambia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/emerge-mulmun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Kabwe",
+          "destinationKey": "zambia",
+          "destinationLabel": "Zambia",
+          "destinationFlag": "🇿🇲",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "emerge-unicaf-mun-2026-2026-11-06",
+          "title": "EMERGE-UNICAF MUN 2026",
+          "startDate": "2026-11-06",
+          "endDate": "2026-11-07",
+          "startMonth": "2026-11",
+          "location": "Lusaka, Zambia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/emerge-unicaf-mun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Lusaka",
+          "destinationKey": "zambia",
+          "destinationLabel": "Zambia",
+          "destinationFlag": "🇿🇲",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "emerge-unicaf-secondary-school-edition-mun-2026-2026-11-27",
+          "title": "EMERGE-UNICAF SECONDARY SCHOOL EDITION MUN 2026",
+          "startDate": "2026-11-27",
+          "endDate": "2026-11-28",
+          "startMonth": "2026-11",
+          "location": "Lusaka, Zambia",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": true,
+          "pageUrl": "https://mymun.com/conferences/emerge-unicaf-secondary-school-edition-mun-2026",
+          "durationDays": 2,
+          "isCancelled": false,
+          "applicationStatus": "open",
+          "city": "Lusaka",
+          "destinationKey": "zambia",
+          "destinationLabel": "Zambia",
+          "destinationFlag": "🇿🇲",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "zimbabwe",
+      "label": "Zimbabwe",
+      "flag": "🇿🇼",
+      "visaPolicy": {
+        "category": "eVisa or visa on arrival",
+        "label": "eVisa or visa on arrival",
+        "stayLimit": "90 days",
+        "verifiedAt": "2026-09-01",
+        "passportOrigin": "Venezuela",
+        "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+        "sources": [
+          {
+            "label": "Passport Index: Venezuela passport dashboard",
+            "url": "https://www.passportindex.org/passport/venezuela/"
+          }
+        ]
+      },
+      "eventCount": 1,
+      "nextEventDate": "2027-03-20",
+      "lastEventDate": "2027-03-23",
+      "cities": [
+        "Harare"
+      ],
+      "events": [
+        {
+          "id": "ajumun-2027-2027-03-20",
+          "title": "AJUMUN 2027",
+          "startDate": "2027-03-20",
+          "endDate": "2027-03-23",
+          "startMonth": "2027-03",
+          "location": "Harare, Zimbabwe",
+          "price": "n/a",
+          "verified": false,
+          "applicationsOpen": false,
+          "pageUrl": "https://mymun.com/conferences/ajumun-2027",
+          "durationDays": 4,
+          "isCancelled": false,
+          "applicationStatus": "closed",
+          "city": "Harare",
+          "destinationKey": "zimbabwe",
+          "destinationLabel": "Zimbabwe",
+          "destinationFlag": "🇿🇼",
+          "visaPolicy": {
+            "category": "eVisa or visa on arrival",
+            "label": "eVisa or visa on arrival",
+            "stayLimit": "90 days",
+            "verifiedAt": "2026-09-01",
+            "passportOrigin": "Venezuela",
+            "note": "Verify the latest rule with the airline and the destination consulate before booking.",
+            "sources": [
+              {
+                "label": "Passport Index: Venezuela passport dashboard",
+                "url": "https://www.passportindex.org/passport/venezuela/"
               }
             ]
           }
